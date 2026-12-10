@@ -1,0 +1,2 @@
+# Test fixture sentinel in redaction tests, not a real secret
+f5271c884c7b28fe3fd6570236b53acfd71f6665:tests/cli.test.ts:generic-api-key:161
